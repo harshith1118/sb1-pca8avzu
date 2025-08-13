@@ -4,12 +4,12 @@ A beautiful, responsive weather dashboard built with React, TypeScript, and Tail
 
 ## Features
 
-- 🌤️ Current weather conditions
-- 🌍 Location-based weather detection  
-- 🔍 City search functionality
-- 📊 Air Quality Index monitoring
-- 📅 3-day weather forecast
-- 📱 Fully responsive design
+- Current weather conditions
+- Location-based weather detection
+- City search functionality
+- Air Quality Index monitoring
+- 3-day weather forecast
+- Fully responsive design
 
 ## Quick Start
 
@@ -27,8 +27,9 @@ npm run build
 ## Deploy
 
 The `dist` folder contains production-ready files that can be deployed to:
+
 - Vercel
-- Netlify  
+- Netlify
 - GitHub Pages
 - Any static hosting service
 
